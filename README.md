@@ -28,6 +28,3 @@ Note:
 * The effectiveness of recommendations may vary based on the quality and quantity of the dataset used.
 * Further optimization and fine-tuning can be done to enhance recommendation accuracy.
 
-Contributors:
-[Harsh Makode]
-For any inquiries or support, please contact [makodeharsh28@gmail.com].
